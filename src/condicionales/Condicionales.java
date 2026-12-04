@@ -42,14 +42,110 @@ public class Condicionales {
 	
 	/**
 	 * Devuelve el precio de una entrada para un evento en función de
-	 * la edad. Los menores de 2 años no pagan; los que tienen entre 2 y 6
-	 * pagan 10 euros; los que tienen entre 6 y 18 pagan 12; los que tienen
+	 * la edad. 
+	 * 
+	 * Primera opción:
+	 * los que tienen entre 2 y 6 pagan 10 euros; 
+	 * los que tienen entre 6 y 18 pagan 12; los que tienen
 	 * entre 18 y 65 pagan 15 y los mayores de 65 no pagan.
+	 * 
+	 * Segunda opción:
+	 * Los menores de 2 años no pagan; 
+	 * Los menores de 7 pagan 10;
+	 * Los menores de 18 pagan 12;
+	 * Los mayores de 64 no pagan.
+	 * Todos los demás (entre 18 y 65) pagan 15.
+	 * 
 	 * @param edad Edad del comprador
 	 * @return precio de la entrada
 	 */
 	public static int getPrecioEntrada(int edad) {
-		
+		/* primera opción
+		if(edad<2)
+			return 0;
+		else if(edad>=2&&edad<6)
+			return 10;
+		else if(edad>=6&&edad<18)
+			return 12;
+		else if(edad>=18&&edad<65)
+			return 15;
+		else
+			return 0;
+		//segunda opción
+		if(edad<2)
+			return 0;
+		else if(edad<7)
+			return 10;
+		else if(edad<18)
+			return 12;
+		else if(edad>64)
+			return 0;
+		else
+			return 15;
+		//tercera opción MAL
+		if(edad<2)
+			return 0;
+		else if(edad<18)
+			return 10;
+		else if(edad<18)
+			return 12;
+		else if(edad>64)
+			return 0;
+		else
+			return 15;*/
+		//cuarta opción (no considera edades negativas)
+		if(edad<2||edad>=65)
+			return 0;
+		else if(edad>=2&&edad<6)
+			return 10;
+		else if(edad>=6&&edad<18)
+			return 12;
+		else 
+			return 15;
 	}
-
+	
+	/**
+	 * Método que recibe una temperatura en grados centígrados
+	 * y devuelve un String diciendo que si hay menos de 0 grados
+	 * hace frío, si hace más de 0 grados hace calor, y si hace 0
+	 * grados no hace ni frio ni calor.
+	 */
+	public static String evaluarTemperatura(int grados) {
+		/*Primera versión: funciona.
+		String temperatura="";
+		if(grados<0)
+			temperatura="Hace frío.";
+		else if(grados>0)
+			temperatura="Hace calor.";
+		else if(grados==0)
+			temperatura="Ni frío ni calor.";
+		else
+			temperatura="Esto no va a pasar nunca";
+		return temperatura;*/
+		/*Segunda versión*/
+		if(grados<0)
+			return "Hace frío.";
+		else if(grados>0)
+			return "Hace calor";
+		else 
+			return "Ni frío ni calor.";
+	}
+	
+	/**
+	 * Método que recibe un número entero y un booleano
+	 * que es true si el número es par
+	 */
+	public static boolean esPar(int numero) {
+		if(numero%2==0)
+			return true;
+		else
+			return false;
+	}
+	
+	/**
+	 * Método que recibe un número entero y muestra un mensaje según sea
+	 * múltiplo de 3, de 5, de ambos o de ninguno.
+	 */
+	
+	
 }
