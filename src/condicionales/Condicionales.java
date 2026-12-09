@@ -99,10 +99,12 @@ public class Condicionales {
 	 * par
 	 */
 	public static boolean esPar(int numero) {
-		if (numero % 2 == 0)
+		/*if (numero % 2 == 0)
 			return true;
 		else
 			return false;
+		*/
+		return numero%2==0;
 	}
 
 	/**
@@ -131,9 +133,17 @@ public class Condicionales {
 			return true;
 		else
 			return false;*/
-		return(edad>18&&tieneCarnet);
+		return (edad>=18&&tieneCarnet);
 	}
-
+	
+	public static boolean puedeConducirAlternativo(int edad, boolean tieneCarnet) {
+	/*	if(edad<18||!tieneCarnet)
+			return false;
+		else
+			return true;*/
+		return !(edad<18||!tieneCarnet);
+	}
+	
 	public static String mensajeConducir(int edad, boolean tieneCarnet) {
 		if (puedeConducir(edad, tieneCarnet))
 			return "Puedes conducir";
