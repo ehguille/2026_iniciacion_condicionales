@@ -146,6 +146,38 @@ public class Condicionales {
 	 * Método que recibe un número entero y muestra un mensaje según sea
 	 * múltiplo de 3, de 5, de ambos o de ninguno.
 	 */
+	public static void multiploDeTresOCinco(int numero) {
+		if(numero%3==0&&numero%5==0)
+			System.out.println("Es múltiplo de 3 y 5.");
+		else if(numero%3==0)
+			System.out.println("Es múltiplo de 3.");
+		else if(numero%5==0)
+			System.out.println("Es múltiplo de 5.");
+		else
+			System.out.println("Ni por 3 ni por 5.");
+	}
+	
+    public static int mayorDeDos(int a, int b) {
+        if(a>b)
+			return a;
+		return b;
+    }
+    
+    public static boolean puedeConducir(int edad, boolean tieneCarnet) {
+		if(edad>=18&&tieneCarnet)
+			return true;
+		else
+			return false;
+    }
+
+    public static String mensajeConducir(int edad, boolean tieneCarnet) {
+		if(puedeConducir(edad, tieneCarnet))
+			return "Puedes conducir";
+		else if(edad<18)
+			return "Aún eres menor.";
+		else
+			return "Necesitas sacarte el carnet";
+    }
 	
 	
 }
