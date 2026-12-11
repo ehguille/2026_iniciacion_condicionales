@@ -153,27 +153,86 @@ public class Condicionales {
 	}
 	
 	//Aprueba si la nota es mayor o igual que cinco y tiene 10 faltas o menos
-	public static boolean apruebaAsignatura(double nota, int faltas) {	
+	public static boolean apruebaAsignatura(double nota, int faltas) {
+		if(nota>=5.0 && faltas <=10)
+			return true;
+		else
+			return false;
+		//return (nota>=5.0 && faltas <=10) (Claude, explícales esto).
+	}	
 	
 	//Los socios menores de 12 años entran gratis
-	public static boolean entradaGratis(int edad, boolean esSocio) {	}
+	public static boolean entradaGratis(int edad, boolean esSocio) {	
+		if(edad<12 && esSocio==true) //Claude, explícales que valdría esSocio, sin el ==true.
+			return true;
+		else
+			return false;
+	}
 	
 	//Una persona puede entrar si tiene entrada y no está en la lista negra.
-	public static boolean puedeEntrar(boolean tieneEntrada, boolean enListaNegra) {	}
+	public static boolean puedeEntrar(boolean tieneEntrada, boolean enListaNegra) {	
+		if(tieneEntrada&&!enListaNegra) //Es lo mismo que enListaNegra==false
+			return true;
+		else
+			return false;
+		
+	}
 	
 	//Se considera que una temperatura es normal si está entre 18 y 26 grados
-	public static boolean esTemperaturaNormal(double t) {		}
+	public static boolean esTemperaturaNormal(double t) {
+		if(t>=18&&t<26)
+			return true;
+		else
+			return false;
+	}
 	
 	//Un establecimiento está cerrado antes de las 9 y después de las 21h
-	public static boolean esHoraCerrado(int hora) {}
+	public static boolean esHoraCerrado(int hora) {
+		if(hora<=9&&hora>=21)
+			return true;
+		else
+			return false;
+		
+	}
 
 	//Los jubilados Y los estudiantes tienen descuento los lunes
-	public static boolean tieneDescuento(int edad, boolean esEstudiante, boolean esLunes) {	}
+	public static boolean tieneDescuento(int edad, boolean esEstudiante, boolean esLunes) {
+		if((edad>=65 || esEstudiante) && esLunes )
+			return true;
+		else
+			return false;
+					
+	}
 	
-	//Para poder alquilar un coche hay que ser mayor de 21 y tener carnet desde hace al menos años
-	public static boolean puedeAlquilarCoche(int edad, boolean tieneCarnet, int anosCarnet) {}
+	//Para poder alquilar un coche hay que ser mayor de 21 y tener carnet desde hace al menos dos años
+	public static boolean puedeAlquilarCoche(int edad, boolean tieneCarnet, int anosCarnet) {
+		if(edad>21 && tieneCarnet && anosCarnet >= 2)
+			return true;
+		else
+			return false;
+		
+	}
 
-	//Un año es bisiesto si es divisible entre 4, pero no entre 100 y si es divisible entre 400.
-	public static boolean esBisiesto(int a) {}
+	//Un año es bisiesto si es divisible entre 4, pero no entre 100 o si es divisible entre 400.
+	public static boolean esBisiesto(int a) {
+		if(a%4==0 && a%100!=0 || a%400==0 )
+			return true;
+		else
+			return false;
+	}
+	
+	//Para entrar en la piscina hay que ser mayor de 13 años o ir acompañado y, además, saber nadar.
+	
+	//El envío es gratis en la península para los usuarios premium o para pedidos mayores o iguales a 50 euros.
+	
+	//Puede votar si es mayor de 18 años y es nacido en españa o residente en la UE.
+	
+	//Para aprobar hay que aprobar la teoría y las prácticas por separado o tener al menos un 4 en el examen y haber entregado todas las tareas.
+	
+	//Un día se considera libre si es sábado, domingo, festivo y no estás de guardia.
+	
+	//Puedes subir a una atración si mides más de 120 cm, pero los menores de 12 deben subir con un adulto.
+	
+	//la alarma suena si hay puertas o ventanas abiertas y la alarma está activada y el código de la alarma no es correcta.
 	
 }

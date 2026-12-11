@@ -34,12 +34,21 @@ public class Aplicacion {
 		System.out.println(Condicionales.mensajeConducir(20, true));
 		System.out.println(Condicionales.mensajeConducir(16, true));
 		System.out.println(Condicionales.mensajeConducir(30, false));
-		*/
+¡
 		boolean puedeConducir;
 		int edad=23;
 		boolean tieneCarnet=true;
 		puedeConducir=Condicionales.puedeConducir(edad, tieneCarnet);
 		System.out.println(edad+ "&&" + tieneCarnet+"="+puedeConducir);
+		*/
+		
+		int edad=70;
+		boolean esEstudiante=true;
+		boolean esLunes=false;
+		
+		boolean resultado=Condicionales.tieneDescuento(edad, esEstudiante, esLunes);
+		
+		System.out.println("edad="+edad+";esEstudiante="+esEstudiante+";esLunes="+esLunes+";resultado="+resultado);
 		
 		s.close();
 	}
