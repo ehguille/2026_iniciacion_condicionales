@@ -129,11 +129,10 @@ public class Condicionales {
 	}
 
 	public static boolean puedeConducir(int edad, boolean tieneCarnet) {
-	/*	if (edad >= 18 && tieneCarnet)
+		if( edad>=18 && tieneCarnet==true)
 			return true;
-		else
-			return false;*/
-		return (edad>=18&&tieneCarnet);
+		else 
+			return false;
 	}
 	
 	public static boolean puedeConducirAlternativo(int edad, boolean tieneCarnet) {
@@ -152,5 +151,29 @@ public class Condicionales {
 		else
 			return "Necesitas sacarte el carnet";
 	}
+	
+	//Aprueba si la nota es mayor o igual que cinco y tiene 10 faltas o menos
+	public static boolean apruebaAsignatura(double nota, int faltas) {	
+	
+	//Los socios menores de 12 años entran gratis
+	public static boolean entradaGratis(int edad, boolean esSocio) {	}
+	
+	//Una persona puede entrar si tiene entrada y no está en la lista negra.
+	public static boolean puedeEntrar(boolean tieneEntrada, boolean enListaNegra) {	}
+	
+	//Se considera que una temperatura es normal si está entre 18 y 26 grados
+	public static boolean esTemperaturaNormal(double t) {		}
+	
+	//Un establecimiento está cerrado antes de las 9 y después de las 21h
+	public static boolean esHoraCerrado(int hora) {}
 
+	//Los jubilados Y los estudiantes tienen descuento los lunes
+	public static boolean tieneDescuento(int edad, boolean esEstudiante, boolean esLunes) {	}
+	
+	//Para poder alquilar un coche hay que ser mayor de 21 y tener carnet desde hace al menos años
+	public static boolean puedeAlquilarCoche(int edad, boolean tieneCarnet, int anosCarnet) {}
+
+	//Un año es bisiesto si es divisible entre 4, pero no entre 100 y si es divisible entre 400.
+	public static boolean esBisiesto(int a) {}
+	
 }

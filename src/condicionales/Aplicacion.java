@@ -26,15 +26,21 @@ public class Aplicacion {
 		 * Condicionales.multiploDeTresOCinco(9);
 		 * Condicionales.multiploDeTresOCinco(10);
 		 * Condicionales.multiploDeTresOCinco(15);
-		 */
+	
 		System.out.println("Introduce dos números:");
 		int mayor = Condicionales.mayorDeDos(s.nextInt(), s.nextInt());
 		System.out.println("El mayor es: " + mayor);
 
-		System.out.println(Condicionales.puedeConducir(20, true));
-		System.out.println(Condicionales.puedeConducir(16, true));
-		System.out.println(Condicionales.puedeConducir(30, false));
-
+		System.out.println(Condicionales.mensajeConducir(20, true));
+		System.out.println(Condicionales.mensajeConducir(16, true));
+		System.out.println(Condicionales.mensajeConducir(30, false));
+		*/
+		boolean puedeConducir;
+		int edad=23;
+		boolean tieneCarnet=true;
+		puedeConducir=Condicionales.puedeConducir(edad, tieneCarnet);
+		System.out.println(edad+ "&&" + tieneCarnet+"="+puedeConducir);
+		
 		s.close();
 	}
 
