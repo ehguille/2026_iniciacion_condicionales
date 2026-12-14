@@ -40,8 +40,7 @@ public class Aplicacion {
 		boolean tieneCarnet=true;
 		puedeConducir=Condicionales.puedeConducir(edad, tieneCarnet);
 		System.out.println(edad+ "&&" + tieneCarnet+"="+puedeConducir);
-		*/
-		
+
 		int edad=70;
 		boolean esEstudiante=true;
 		boolean esLunes=false;
@@ -50,7 +49,16 @@ public class Aplicacion {
 		
 		System.out.println("edad="+edad+";esEstudiante="+esEstudiante+";esLunes="+esLunes+";resultado="+resultado);
 		
-		s.close();
+		s.close();*/
+		
+		String dia="LUNES";
+		String dia2="LUNES";
+		
+		if(dia.equals(dia2))
+			System.out.println("Son iguales");
+		else
+			System.out.println("Son distintos");
+		
 	}
 
 	public static void main(String[] args) {

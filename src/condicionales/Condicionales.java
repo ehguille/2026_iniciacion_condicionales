@@ -222,17 +222,64 @@ public class Condicionales {
 	}
 	
 	//Para entrar en la piscina hay que ser mayor de 13 años o ir acompañado y, además, saber nadar.
+	public static boolean entraPiscina(int edad, boolean vaAcompanado, boolean sabeNadar) {
+		if((edad>13||vaAcompanado)&&sabeNadar) 
+			return true;
+		return false;
+	}
 	
 	//El envío es gratis en la península para los usuarios premium o para pedidos mayores o iguales a 50 euros.
+	public static boolean envioGratis(boolean destinoPeninsula, boolean esUsuarioPremium, int cuantiaPedido) {
+		if(destinoPeninsula && (esUsuarioPremium || cuantiaPedido >= 50))
+			return true;
+		return false;
+	}
 	
 	//Puede votar si es mayor de 18 años y es nacido en españa o residente en la UE.
+	public static boolean puedeVotar(int edad, boolean nacidoEnEspanya, boolean residenteUE) {
+		if(edad>18 && (nacidoEnEspanya||residenteUE))
+				return true;
+		return false;
+	}
 	
-	//Para aprobar hay que aprobar la teoría y las prácticas por separado o tener al menos un 4 en el examen y haber entregado todas las tareas.
+	
+	//Para aprobar hay que aprobar la teoría y las prácticas por separado o tener 
+	//al menos un 4 en el examen y haber entregado todas las tareas.
+	public static boolean estaAprobado(int notaTeoria, int notaPractica, int notaExamen, boolean todasTareasEntregadas) {
+		if((notaTeoria>=5 && notaPractica>=5) || (notaExamen>=4 && todasTareasEntregadas))
+			return true;
+		return false;
+	}
 	
 	//Un día se considera libre si es sábado, domingo, festivo y no estás de guardia.
+	public static boolean esDiaLibre(String dia, boolean esFestivo, boolean estoyDeGuardia) {
+		if((dia.equals("SABADO")||dia=="DOMINGO"||esFestivo)&&!estoyDeGuardia)
+			return true;
+		else
+			return false;
+	}
 	
 	//Puedes subir a una atración si mides más de 120 cm, pero los menores de 12 deben subir con un adulto.
+	public static boolean puedeSubir(int altura, int edad, boolean vaAcompanado) {
+		if(altura>120) {
+			if(edad<12 && vaAcompanado || edad>=12)
+				return true;
+			else
+				return false;
+		}
+		else
+			return false;
+	}
 	
-	//la alarma suena si hay puertas o ventanas abiertas y la alarma está activada y el código de la alarma no es correcta.
+	
+	//la alarma suena si hay puertas o ventanas abiertas y la alarma está activada y el código
+	//de la alarma no es correcta.
+	public static boolean suenaAlarma(boolean puertaAbierta, boolean ventanaAbierta, boolean alarmaActiva, boolean codigoIncorrecto) {
+		if((puertaAbierta||ventanaAbierta)&&alarmaActiva&&codigoIncorrecto)
+			return true;
+		else
+			return false;
+	}
+	
 	
 }
