@@ -60,9 +60,9 @@ public class Aplicacion {
 			System.out.println("Son distintos");
 		
 		String dia=Condicionales.getDiaSemana(6);
-		System.out.println(dia);*/
+		System.out.println(dia);
 		System.out.println(Condicionales.calcular(1, '+', 2));
-		
+		System.out.println(Condicionales.getNotaPonderada(55, 100));*/
 	}
 
 	public static void main(String[] args) {

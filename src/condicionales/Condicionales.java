@@ -379,10 +379,67 @@ public class Condicionales {
 			return op1+" "+operacion+" "+op2+" = "+(op1*op2);
 		case '/':
 			return op1+" "+operacion+" "+op2+" = "+(op1/op2);
+		case '^':
+			return op1+" "+operacion+" "+op2+" = "+(op1^op2);
+		case '%':
+			return op1+" "+operacion+" "+op2+" = "+(op1%op2);
 			default:
 				return "";
 		}
 	}
 	
+	public static int getCuadrante(int x, int y) {
+		if(x>0&&y>0)
+			return 1;
+		else if(x<0&&y>0)
+			return 2;
+		else if(x<0&&y<0)
+			return 3;
+		else if(x>0&&y<0)
+			return 4;
+		else
+			return -1;//Si está en alguno de los ejes o en el centro
+	}
+	
+	public static String ordenar(int a, int b, int c) {
+		String ordenado;
+		if (a >= b && b >= c)
+			ordenado = a + " " + b + " " + c;
+		else if (a >= c && c >= b)
+			ordenado = a + " " + c + " " + b;
+		else if (b >= a && a >= c)
+			ordenado = b + " " + a + " " + c;
+		else if (b >= c && c >= a)
+			ordenado = b + " " + c + " " + a;
+		else if (c >= a && a >= b)
+			ordenado = c + " " + a + " " + b;
+		else
+			ordenado = c + " " + b + " " + a;
+		return ordenado;
+	}
+	
+	/*
+	Nota final con condiciones: la media ponderada de teoría (40 %) 
+	y práctica (60 %). Si alguna de las dos no llega a 4, la nota
+	final es como máximo 4. Además, se redondea hacia abajo
+	según la nota y se devuelve también el texto (suspenso, aprobado…). 
+	*/
+	public static String getNotaPonderada(double teoria, double practica) {
+		if(teoria <40 || practica < 40)
+			return "Suspenso (40, por no llegar al mínimo)";
+		else {
+			int nota=(int)(teoria*0.40+practica*0.6); 
+			if(nota<50)
+				return "Suspenso: "+nota;
+			else if(nota<60)
+				return "Aprobado: "+nota;
+			else if(nota<70)
+				return "Bien: "+nota;
+			else if(nota<90)
+				return "Notable: "+nota;
+			else 
+				return "Sobresaliente: "+nota;
+		}
+	}
 	
 }
