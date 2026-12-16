@@ -358,7 +358,31 @@ public class Condicionales {
 	 * Recibe dos números enteros y un operador (+, -, *, /, %) y devuelve un
 	 * String con la operación y su resultado. Si el operador no es válido o se
 	 * intenta dividir entre cero, devuelve un mensaje de error.
-	 */
+
+
+	
+	calcular(7, '+', 2)  →  7 + 2 = 9
+			calcular(7, 'x', 2)  →  7 * 2 = 14
+			calcular(7, '/', 2)  →  7 / 2 = 3
+			calcular(7, '%', 2)  →  7 % 2 = 1
+			calcular(7, '/', 0)  →  No se puede dividir entre cero.
+			calcular(7, '^', 2)  →  Operador no válido: ^
+	*/
+	
+	public static String calcular(int op1, char operacion, int op2) {
+		switch(operacion) {
+		case '+':
+			return op1+" "+operacion+" "+op2+" = "+(op1+op2);
+		case '-':
+			return op1+" "+operacion+" "+op2+" = "+(op1-op2);
+		case 'x':
+			return op1+" "+operacion+" "+op2+" = "+(op1*op2);
+		case '/':
+			return op1+" "+operacion+" "+op2+" = "+(op1/op2);
+			default:
+				return "";
+		}
+	}
 	
 	
 }

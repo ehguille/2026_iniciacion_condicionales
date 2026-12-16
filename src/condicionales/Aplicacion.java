@@ -57,10 +57,11 @@ public class Aplicacion {
 		if(dia.equals(dia2))
 			System.out.println("Son iguales");
 		else
-			System.out.println("Son distintos");*/
+			System.out.println("Son distintos");
 		
 		String dia=Condicionales.getDiaSemana(6);
-		System.out.println(dia);
+		System.out.println(dia);*/
+		System.out.println(Condicionales.calcular(1, '+', 2));
 		
 	}
 
