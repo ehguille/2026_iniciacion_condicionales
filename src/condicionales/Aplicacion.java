@@ -49,7 +49,7 @@ public class Aplicacion {
 		
 		System.out.println("edad="+edad+";esEstudiante="+esEstudiante+";esLunes="+esLunes+";resultado="+resultado);
 		
-		s.close();*/
+		s.close();
 		
 		String dia="LUNES";
 		String dia2="LUNES";
@@ -57,7 +57,10 @@ public class Aplicacion {
 		if(dia.equals(dia2))
 			System.out.println("Son iguales");
 		else
-			System.out.println("Son distintos");
+			System.out.println("Son distintos");*/
+		
+		String dia=Condicionales.getDiaSemana(6);
+		System.out.println(dia);
 		
 	}
 

@@ -281,5 +281,43 @@ public class Condicionales {
 			return false;
 	}
 	
+	public static String getDiaSemana(int diaNumero) {
+		String diaCadena="";
+		switch(diaNumero) {
+		case 1:
+			diaCadena= "Lunes";
+			System.out.println("Paso por el lunes");
+			break;
+		case 2: 
+			diaCadena= "Martes";
+			System.out.println("Paso por el martes");
+			break;
+		case 3:
+			diaCadena= "Miércoles";
+			System.out.println("Paso por el miercoles");
+			break;
+		case 4:
+			diaCadena= "Jueves";
+			System.out.println("Paso por el jueves");
+			break;
+		case 5:
+			diaCadena= "Viernes";
+			System.out.println("Paso por el viernes");
+			break;
+		case 6:
+			diaCadena= "Sábado";
+			System.out.println("Paso por el sábado");
+			break;
+		case 7:
+			diaCadena= "Domingo";
+			System.out.println("Paso por el domingo");
+			break;
+			default:
+				diaCadena= "Te has equivocado de número";
+				System.out.println("Paso por el default");
+		}
+		return diaCadena;
+	}
+	
 	
 }
