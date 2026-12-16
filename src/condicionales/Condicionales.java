@@ -188,7 +188,7 @@ public class Condicionales {
 	
 	//Un establecimiento está cerrado antes de las 9 y después de las 21h
 	public static boolean esHoraCerrado(int hora) {
-		if(hora<=9&&hora>=21)
+		if(hora<=9||hora>=21)
 			return true;
 		else
 			return false;
@@ -253,7 +253,7 @@ public class Condicionales {
 	
 	//Un día se considera libre si es sábado, domingo, festivo y no estás de guardia.
 	public static boolean esDiaLibre(String dia, boolean esFestivo, boolean estoyDeGuardia) {
-		if((dia.equals("SABADO")||dia=="DOMINGO"||esFestivo)&&!estoyDeGuardia)
+		if((dia.equals("SABADO")||dia.equals("DOMINGO")||esFestivo)&&!estoyDeGuardia)
 			return true;
 		else
 			return false;
